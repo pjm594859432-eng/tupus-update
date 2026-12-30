@@ -1,6 +1,6 @@
 {
   "version": "3.1.1",
   "notes": "修复已知bug",
-  "url_arm64": "https://github.com/pjm594859432-eng/tupus-update/releases/tag/v3.1.1",
+  "url_arm64": "https://github.com/pjm594859432-eng/tupus-update/releases/download/v3.1.1/图谱生工具3.1.1.zip",
   "sha256_arm64": "3AF14B32BBE12A05A06BD5A1E20BA848F525A8B280518DFDD04E5F7365E684E0"
 }
