@@ -1,6 +1,6 @@
 {
-  "version": "3.0.1",
-  "notes": "增加批量命名、贴纸功能、千川上传入口，移除方形尺寸。",
-  "url_arm64": "https://github.com/pjm594859432-eng/tupus-update/releases/download/v3.1.0/3.1.zip",
+  "version": "3.1.1",
+  "notes": "修复已知bug",
+  "url_arm64": "https://github.com/pjm594859432-eng/tupus-update/releases/tag/v3.1.1",
   "sha256_arm64": "3AF14B32BBE12A05A06BD5A1E20BA848F525A8B280518DFDD04E5F7365E684E0"
 }
